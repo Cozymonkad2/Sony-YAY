@@ -5,3 +5,5 @@
 #EXTINF:-1 tvg-id="Sony Yay",Sony Yay
 https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/hdntl=exp=1797665405~acl=%2f*~id=23164058346727393630977489120165~data=hdntl~hmac=5efa025fb2d5ad2da95ee722e150b5f5d981e7dfd3aa1104a2a7bd894d747b08/master_3500.m3u8?aka_me_session_id=AAAAAAAAAAB9MiZrAAAAAGWxZihDaYquZZ2EaSSSxI6A0OuEX7z2UphtD2yvjvSyNeNhHqkYsvH9J6vFveIJ0+%2fXXBa0C7iH&aka_media_format_type=hls
 
+#EXTINF:-1 tvg-id="sony-yay",Sony-Yay
+https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1797593064~acl=/*~id=26828746380462232184724596209047~hmac=b9541c9542f9e838aae92004da6aaba16d5aab8c2449e4eeff6295781e4dc27a
