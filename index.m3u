@@ -1,7 +1,7 @@
-#EXTM3U
 #EXTM3U x-tvg-url="https://mrxtron.github.io/XtroEPG/epg.xml.gz" url-tvg="https://mrxtron.github.io/XtroEPG/epg.xml.gz"
+#PLAYLIST:index
+# Built with the CODECS.COM Playlist Builder
 
-#EXTINF:-1 tvg-id="sony-yay" tvg-name="Sony Yay" tvg-language="Hindi" group-title=" SonyLiv Channel",Sony Yay
-#EXTHTTP:{"Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"}
+#EXTINF:-1 tvg-id="Sony Yay",Sony Yay
 https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1797593064~acl=/*~id=26828746380462232184724596209047~hmac=b9541c9542f9e838aae92004da6aaba16d5aab8c2449e4eeff6295781e4dc27a
 
