@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://mrxtron.github.io/XtroEPG/epg.xml.gz" url-tvg="https://mrxtron.github.io/XtroEPG/epg.xml.gz"
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/Cozymonkad2/Filtered-Airtel-EPG/main/epg/selected.xml.gz" url-tvg="https://raw.githubusercontent.com/Cozymonkad2/Filtered-Airtel-EPG/main/epg/selected.xml.gz"
 #PLAYLIST:index
 # Built with the CODECS.COM Playlist Builder
 
